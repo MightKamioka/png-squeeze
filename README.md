@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![make.fun rank](https://make.fun/badge/png-squeeze-01-run-20261127/MightKamioka/png-squeeze/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+[![make.fun reward](https://make.fun/badge/png-squeeze-01-run-20261127/MightKamioka/png-squeeze/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127)
+
 # Lossless PNG squeeze (png-squeeze-01)
 
 `node main.ts` reads each `/input/<id>/image.png` (a stored RGBA PNG) and writes a smaller PNG with identical pixels to
